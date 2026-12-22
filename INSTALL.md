@@ -39,4 +39,5 @@ node --check lib/client.js
 
 - 本插件依赖 DSH 的 `connection`、`storageDomain` host 服务，以及客户端的 `slots`、`sessions` 服务
 - 路由挂在 `/api/dsh-session-notes`，由 `connection.fetch` 鉴权保护
+- 图片以 data URL 形式写入 Markdown 文本（单张 ≤ 5MB），随笔记一起保存在存储域中
 - 目标 DSH 版本变化时，需要核对 `dsh` client slot API 与 `dsh-storage-domain` 版本

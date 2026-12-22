@@ -8,16 +8,19 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 
 - [x] DSH 插件包结构：host half + browser half + `cordis.patch.yml` + `package.json#dsh`
 - [x] Host：持久化存储域 `dsh_session_notes` + 认证路由 `GET/POST /api/dsh-session-notes`
-- [x] Client：输入框上方「笔记」按钮 + 弹框
-- [x] 当前会话：单输入框，输入后 400ms 防抖自动保存，关闭/切走时落盘
+- [x] 输入框上方「笔记」按钮 + 弹框
+- [x] 按钮移到 `conversation.input.left`，与模式选择器同一行
+- [x] 当前会话：单输入框 + Markdown 格式工具栏 + 预览切换，输入后 400ms 防抖自动保存
+- [x] 图片：支持粘贴截图、拖入图片、文件选择插入 Markdown 图片（5MB 上限）
 - [x] 全部会话：每会话一条卡片，显示会话标题、更新时间、正文；点标题跳回对应会话
-- [ ] Markdown 工具栏 / 预览（后续）
 - [ ] `session_note_*` AI 工具（后续）
 
 ## 功能
 
-- 输入框上方「笔记」按钮打开弹框
+- 输入框工具行「笔记」按钮（与模式选择器同一行）打开弹框
 - 当前会话只有一个自动保存的输入框，刷新/重启不丢
+- Markdown 工具栏（加粗/斜体/标题/列表/引用/行内代码/链接/图片）+ 底部「预览 / 返回编辑」
+- 支持粘贴截图、拖入图片、选择图片文件，插入 Markdown 图片（单张 ≤ 5MB）
 - 弹框内切换「当前会话 / 全部会话」
 - 全部会话按更新时间倒序，点会话标题跳回原会话
 
