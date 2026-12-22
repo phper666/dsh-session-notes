@@ -2,7 +2,9 @@
 
 DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个会话一个自动保存的输入框，顶部汇总全部会话笔记，点会话标题跳回对应会话。
 
-> 目标版本：DSH `0.3.0-rc.3`（本机 Hull Desktop `0.1.10` 内置）。适用于 DSH 的 `web` / `hull` profile；不适用于 OpenCode。
+## 截图
+
+![当前会话笔记弹框](./docs/screenshots/current-session.png)
 
 ## 当前进度（最小原型）
 

@@ -26,7 +26,8 @@
     "lib/**/*.js",
     "cordis.patch.yml",
     "README.md",
-    "INSTALL.md"
+    "INSTALL.md",
+    "docs/screenshots"
   ],
   "engines": {
     "node": ">=22"
