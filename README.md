@@ -20,7 +20,7 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 - 输入框工具行「笔记」按钮（与模式选择器同一行）打开弹框
 - 当前会话只有一个自动保存的输入框，刷新/重启不丢
 - Markdown 工具栏（加粗/斜体/标题/列表/引用/行内代码/链接/图片）+ 底部「预览 / 返回编辑」
-- 支持粘贴截图、拖入图片、选择图片文件，图片保存到 `~/.dsh/session-notes-images/`（可用环境变量 `DSH_SESSION_NOTES_IMAGE_DIR` 覆盖），Markdown 里写入 `/api/dsh-session-notes?image=...` 短路径，预览居中渲染缩略图（最大高度 200px），点击图片打开可缩放的浮动预览面板（− / + / 🔍 / 适应 / 关闭，支持滚轮/双指捏合缩放、⌘+右键放大、⌘+左键缩小，单张 ≤ 5MB）
+- 支持粘贴截图、拖入图片、选择图片文件，图片保存到 `~/.dsh/session-notes-images/`（可用环境变量 `DSH_SESSION_NOTES_IMAGE_DIR` 覆盖），Markdown 里写入 `/api/dsh-session-notes?image=...` 短路径，预览居中渲染缩略图（最大高度 200px），点击图片打开可缩放的浮动预览面板（− / + / 🔍 放大镜切换 200% / 适应 / 关闭；⌘+右键点击处放大、⌘+左键缩小；双指滑动平移）；单张 ≤ 5MB
 - 弹框内切换「当前会话 / 全部会话」
 - 全部会话按更新时间倒序，点会话标题跳回原会话
 
