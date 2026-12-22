@@ -4,7 +4,13 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 
 ## 截图
 
-![当前会话笔记弹框](./docs/screenshots/current-session.png)
+输入框工具行「笔记」按钮：
+
+![输入框工具行「笔记」按钮](./docs/screenshots/composer-button.png)
+
+当前会话笔记弹框：
+
+![当前会话笔记弹框](./docs/screenshots/session-modal.png)
 
 ## 当前进度（最小原型）
 
