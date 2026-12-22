@@ -11,7 +11,7 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 - [x] 输入框上方「笔记」按钮 + 弹框
 - [x] 按钮移到 `conversation.input.left`，与模式选择器同一行
 - [x] 当前会话：单输入框 + Markdown 格式工具栏 + 预览切换，输入后 400ms 防抖自动保存
-- [x] 图片：支持粘贴截图、拖入图片、文件选择插入 Markdown 图片（5MB 上限）
+- [x] 图片：粘贴截图/拖入/选择图片 → 保存到本机目录 `~/.dsh/session-notes-images/`，Markdown 写入短路径，预览用 `<img>` 渲染（5MB 上限）
 - [x] 全部会话：每会话一条卡片，显示会话标题、更新时间、正文；点标题跳回对应会话
 - [ ] `session_note_*` AI 工具（后续）
 
@@ -20,7 +20,7 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 - 输入框工具行「笔记」按钮（与模式选择器同一行）打开弹框
 - 当前会话只有一个自动保存的输入框，刷新/重启不丢
 - Markdown 工具栏（加粗/斜体/标题/列表/引用/行内代码/链接/图片）+ 底部「预览 / 返回编辑」
-- 支持粘贴截图、拖入图片、选择图片文件，插入 Markdown 图片（单张 ≤ 5MB）
+- 支持粘贴截图、拖入图片、选择图片文件，图片保存到 `~/.dsh/session-notes-images/`（可用环境变量 `DSH_SESSION_NOTES_IMAGE_DIR` 覆盖），Markdown 里写入 `/api/dsh-session-notes?image=...` 短路径，预览直接渲染（单张 ≤ 5MB）
 - 弹框内切换「当前会话 / 全部会话」
 - 全部会话按更新时间倒序，点会话标题跳回原会话
 
@@ -34,6 +34,7 @@ DSH Harness（DeepSeek Harness / Hull Desktop）的会话笔记插件：每个�
 ## 存储
 
 - Domain `dsh_session_notes`，table `notes`：记录 `{ sessionId, text, updatedAt }`
+- 图片文件：`~/.dsh/session-notes-images/image-*.png|jpg|gif|webp`（不随笔记删除自动清理）
 
 ## 安装
 
