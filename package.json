@@ -1,0 +1,27 @@
+{
+  "name": "dsh-session-notes",
+  "version": "0.1.0",
+  "description": "DSH Harness 会话笔记插件：每个会话一个自动保存的输入框，支持全部会话总览与点击跳转。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "notes", "session-notes", "笔记"],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib/**/*.js", "cordis.patch.yml", "README.md", "INSTALL.md"],
+  "engines": { "node": ">=22" },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-storage-domain": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true },
+    "compatibility": {
+      "dshReleases": { "0.3.0-rc.3": "compatible" }
+    }
+  }
+}
