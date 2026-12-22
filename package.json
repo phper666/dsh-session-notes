@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-notes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH Harness 会话笔记插件：每个会话一个自动保存的输入框，支持全部会话总览与点击跳转。",
   "type": "module",
   "license": "MIT",
