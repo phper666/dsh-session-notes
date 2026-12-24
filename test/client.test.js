@@ -42,7 +42,7 @@ describe("browser plugin", () => {
 
   it("keeps preview layout and thumbnail rules in the stylesheet", () => {
     assert.match(STYLE, /\.sn-preview\{[^}]*padding:8px 10px/);
-    assert.match(STYLE, /\.sn-preview img\{[^}]*max-height:240px/);
+    assert.match(STYLE, /\.sn-preview img\{[^}]*max-height:420px/);
     assert.match(STYLE, /\.sn-thumb\{[^}]*width:72px;height:48px/);
   });
 
