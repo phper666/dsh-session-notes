@@ -25,7 +25,7 @@ const plugin = loaded.factory((id) => {
   if (id === "react") return ReactStub;
   throw new Error(`unexpected require: ${id}`);
 });
-const { safeUrl, renderMarkdown, noteSummary, noteImages, formatTime, STYLE, SAVE_DELAY_MS, MAX_IMAGE_BYTES } =
+const { safeUrl, renderMarkdown, noteSummary, noteImages, nextListPrefix, formatTime, STYLE, SAVE_DELAY_MS, MAX_IMAGE_BYTES } =
   plugin.__internals;
 
 describe("browser plugin", () => {
@@ -123,4 +123,14 @@ describe("browser plugin", () => {
     const date = new Date(2026, 0, 2, 3, 4);
     assert.equal(formatTime(date.getTime()), "2026-01-02 03:04");
   });
+
+  it("continues ordered and unordered list markers", () => {
+    assert.equal(nextListPrefix("1. 第一项"), "2. ");
+    assert.equal(nextListPrefix("9) item"), "10) ");
+    assert.equal(nextListPrefix("  - 子项"), "  - ");
+    assert.equal(nextListPrefix("  + 子项"), "  + ");
+    assert.equal(nextListPrefix("1. "), "");
+    assert.equal(nextListPrefix("plain text"), "");
+  });
+
 });
