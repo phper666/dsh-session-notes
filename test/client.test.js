@@ -25,7 +25,7 @@ const plugin = loaded.factory((id) => {
   if (id === "react") return ReactStub;
   throw new Error(`unexpected require: ${id}`);
 });
-const { safeUrl, renderMarkdown, noteSummary, noteImages, nextListPrefix, formatTime, STYLE, SAVE_DELAY_MS, MAX_IMAGE_BYTES } =
+const { safeUrl, renderMarkdown, noteSummary, noteImages, nextListPrefix, continueListAfterNewline, formatTime, STYLE, SAVE_DELAY_MS, MAX_IMAGE_BYTES } =
   plugin.__internals;
 
 describe("browser plugin", () => {
@@ -126,11 +126,16 @@ describe("browser plugin", () => {
 
   it("continues ordered and unordered list markers", () => {
     assert.equal(nextListPrefix("1. 第一项"), "2. ");
+    assert.equal(nextListPrefix("1.第一项"), "2. ");
     assert.equal(nextListPrefix("9) item"), "10) ");
     assert.equal(nextListPrefix("  - 子项"), "  - ");
     assert.equal(nextListPrefix("  + 子项"), "  + ");
     assert.equal(nextListPrefix("1. "), "");
     assert.equal(nextListPrefix("plain text"), "");
+    const continued = continueListAfterNewline("1. 第一项", "1. 第一项\n");
+    assert.equal(continued.value, "1. 第一项\n2. ");
+    assert.equal(continued.caret, continued.value.length);
+    assert.equal(continueListAfterNewline("plain", "plain\n"), null);
   });
 
 });
