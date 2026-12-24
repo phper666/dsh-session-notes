@@ -44,6 +44,8 @@ describe("browser plugin", () => {
     assert.match(STYLE, /\.sn-preview\{[^}]*padding:8px 10px/);
     assert.match(STYLE, /\.sn-preview img\{[^}]*max-height:420px/);
     assert.match(STYLE, /\.sn-thumb\{[^}]*width:72px;height:48px/);
+    assert.match(STYLE, /\.sn-dialog\[data-size="full"\]/);
+    assert.match(STYLE, /\.sn-live-preview\{/);
   });
 
   it("accepts only safe image and link URLs", () => {
