@@ -4,7 +4,7 @@
 
 - DSH Harness `0.3.0-rc.3`（Hull Desktop `0.1.10` 对应内置版本）
 - DSH `web` 或 `hull` profile
-- 仓库当前为 Private，需要 collaborator 权限；改为 Public 后可直接用 GitHub 地址安装
+- 仓库已公开，可直接用 GitHub 地址安装
 
 ## 安装（发布到 npm 后）
 
@@ -12,7 +12,7 @@
 dsh plugin --profile web add dsh-session-notes
 ```
 
-## 安装（GitHub 仓库，当前私有，需已登录有权限的 git）
+## 安装（GitHub 仓库）
 
 ```bash
 dsh plugin --profile web add github:phper666/dsh-session-notes
